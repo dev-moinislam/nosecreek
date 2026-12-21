@@ -36,7 +36,7 @@ export default function AdminLocationsPage() {
             directionsUrl: d.seo?.directionsUrl || "https://www.google.com/maps/dir//Nose+Creek+Physiotherapy",
             insuranceNote: d.seo?.insuranceNote || "Insurance-covered physiotherapy · Extended-health direct billing available.",
             hoursList: d.seo?.hoursList || [
-              { day: "Monday – Friday", hours: "6:45 AM – 7:15 PM" },
+              { day: "Monday – Friday", hours: "7:00 AM – 8:00 PM" },
               { day: "Saturday", hours: "8:00 AM – 2:00 PM" },
               { day: "Sunday", hours: "Closed" }
             ],
@@ -512,7 +512,7 @@ function LocationEditorModal({
                     value={row.hours}
                     onChange={(e) => handleUpdateHour(rIdx, "hours", e.target.value)}
                     style={inputStyle}
-                    placeholder="Time (e.g. 6:45 AM – 7:15 PM or Closed)"
+                    placeholder="Time (e.g. 7:00 AM – 8:00 PM or Closed)"
                   />
                   <button
                     type="button"

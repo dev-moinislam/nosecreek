@@ -180,7 +180,6 @@ export default function AppointmentForm({ onSuccessClose }: AppointmentFormProps
           >
             <option value="">-- Choose a Service --</option>
             <option value="physiotherapy">Physiotherapy</option>
-            <option value="chiropractic-care">Chiropractic Care</option>
             <option value="sports-rehab">Sports Injury Rehabilitation</option>
             <option value="massage-therapy">Massage Therapy</option>
           </select>

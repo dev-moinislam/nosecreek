@@ -16,7 +16,7 @@ const DEFAULT_SITE_SETTINGS: SiteSettings = {
     address: "8220 Centre St NE #153, Calgary, AB T3K 1J7"
   },
   openingHours: {
-    weekdays: "6:45 AM – 7:15 PM",
+    weekdays: "7:00 AM – 8:00 PM",
     saturday: "8:00 AM – 2:00 PM",
     sunday: "Closed"
   },

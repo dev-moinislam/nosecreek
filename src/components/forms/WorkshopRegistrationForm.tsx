@@ -179,7 +179,6 @@ export default function WorkshopRegistrationForm() {
             <option value="Knee Pain / Arthritis">Knee Pain / Arthritis</option>
             <option value="Foot / Ankle / Plantar Fasciitis">Foot / Ankle / Plantar Fasciitis</option>
             <option value="Hip Joint">Hip Joint</option>
-            <option value="Pelvic Health / Postpartum">Pelvic Health / Postpartum</option>
             <option value="Headaches / Migraines">Headaches / Migraines</option>
             <option value="Sports Injury">Sports Injury</option>
             <option value="General Stiffness / Unsure">General Stiffness / Unsure</option>

@@ -8,13 +8,13 @@
     "mapEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2503.7027581561765!2d-114.09503612349079!3d51.132514538183226!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x53716503c200be6f%3A0xe54d9095bb12be8f!2sNose%20Creek%20Physiotherapy%20-%20Beddington!5e0!3m2!1sen!2sca!4v1700000000000!5m2!1sen!2sca"
   },
   "openingHours": {
-    "friday": "7:00 am — 6:00 pm",
     "monday": "7:00 am — 8:00 pm",
-    "sunday": "Closed",
     "tuesday": "7:00 am — 8:00 pm",
-    "saturday": "8:00 am — 1:00 pm",
+    "wednesday": "7:00 am — 8:00 pm",
     "thursday": "7:00 am — 8:00 pm",
-    "wednesday": "7:00 am — 8:00 pm"
+    "friday": "7:00 am — 8:00 pm",
+    "saturday": "8:00 am — 2:00 pm",
+    "sunday": "Closed"
   },
   "socialLinks": {
     "tiktok": "https://tiktok.com/@nosecreekphysio",
@@ -23,7 +23,7 @@
   },
   "bookingUrl": "#booking",
   "primaryCTA": "Book Online",
-  "footerContent": "© 2026 Nose Creek Physiotherapy. All rights reserved. Registered physiotherapy, chiropractic, and massage therapy clinic in Calgary.",
+  "footerContent": "© 2026 Nose Creek Physiotherapy. All rights reserved. Registered physiotherapy, massage therapy, and acupuncture clinic in Calgary.",
   "seo": {
     "pages": {
       "/about": {
@@ -39,9 +39,9 @@
     "favicon": "",
     "ogImage": "/images/og-home.jpg",
     "ogTitle": "Nose Creek Physiotherapy | Calgary NW & NE",
-    "description": "Welcome to Nose Creek Physiotherapy in Calgary. We offer patient-focused physical therapy, chiropractic adjustments, and dry needling since 2001.",
+    "description": "Welcome to Nose Creek Physiotherapy in Calgary. We offer patient-focused physical therapy, massage therapy, and dry needling since 2001.",
     "canonicalUrl": "https://nosecreekphysiotherapy.com",
-    "ogDescription": "Move well and feel better with our expert-led, tailored physiotherapy, massage therapy, and chiropractic care in Calgary."
+    "ogDescription": "Move well and feel better with our expert-led, tailored physiotherapy, massage therapy, and acupuncture in Calgary."
   },
   "favicon": "",
   "marketing": {
@@ -100,10 +100,6 @@
                 "label": "Acupuncture & TCM"
               },
               {
-                "href": "/services/chiropractic",
-                "label": "Chiropractic Care"
-              },
-              {
                 "href": "/services/shockwave-therapy",
                 "label": "Shockwave Therapy"
               },
@@ -118,10 +114,6 @@
               {
                 "href": "/services/knee-bracing",
                 "label": "Knee Bracing"
-              },
-              {
-                "href": "/services/pelvic-health",
-                "label": "Pelvic Health"
               }
             ],
             "title": "Clinical Services"
@@ -231,7 +223,7 @@
         ],
         "contactEmail": "info@nosecreekphysiotherapy.com",
         "contactPhone": "403-295-8590",
-        "copyrightText": "© 2026 Nose Creek Physiotherapy. All rights reserved. Registered physiotherapy, chiropractic, and massage therapy clinic in Calgary.",
+        "copyrightText": "© 2026 Nose Creek Physiotherapy. All rights reserved. Registered physiotherapy, massage therapy, and acupuncture clinic in Calgary.",
         "contactAddress": "#22, 8120 Beddington Blvd NW, Calgary, AB T3K 2A8",
         "disclaimerText": "The information provided on this website is for educational purposes only and should not be substituted for professional medical advice, diagnosis, or treatment."
       },
@@ -265,13 +257,6 @@
                 "children": []
               },
               {
-                "id": "srv-chiropractic",
-                "href": "/services/chiropractic",
-                "label": "Chiropractic Care",
-                "enabled": true,
-                "children": []
-              },
-              {
                 "id": "srv-shockwave-therapy",
                 "href": "/services/shockwave-therapy",
                 "label": "Shockwave Therapy",
@@ -296,13 +281,6 @@
                 "id": "srv-knee-bracing",
                 "href": "/services/knee-bracing",
                 "label": "Knee Bracing",
-                "enabled": true,
-                "children": []
-              },
-              {
-                "id": "srv-pelvic-health",
-                "href": "/services/pelvic-health",
-                "label": "Pelvic Health",
                 "enabled": true,
                 "children": []
               }
@@ -539,10 +517,6 @@
               "href": "/services/acupuncture"
             },
             {
-              "label": "Chiropractic Care",
-              "href": "/services/chiropractic"
-            },
-            {
               "label": "Shockwave Therapy",
               "href": "/services/shockwave-therapy"
             },
@@ -557,10 +531,6 @@
             {
               "label": "Knee Bracing",
               "href": "/services/knee-bracing"
-            },
-            {
-              "label": "Pelvic Health",
-              "href": "/services/pelvic-health"
             }
           ],
           "title": "Clinical Services"
@@ -654,7 +624,7 @@
       ],
       "contactEmail": "info@nosecreekphysiotherapy.com",
       "contactPhone": "403-295-8590",
-      "copyrightText": "© 2026 Nose Creek Physiotherapy. All rights reserved. Registered physiotherapy, chiropractic, and massage therapy clinic in Calgary.",
+      "copyrightText": "© 2026 Nose Creek Physiotherapy. All rights reserved. Registered physiotherapy, massage therapy, and acupuncture clinic in Calgary.",
       "contactAddress": "#22, 8120 Beddington Blvd NW, Calgary, AB T3K 2A8",
       "disclaimerText": "The information provided on this website is for educational purposes only and should not be substituted for professional medical advice, diagnosis, or treatment."
     },
@@ -688,13 +658,6 @@
               "children": []
             },
             {
-              "id": "srv-chiropractic",
-              "href": "/services/chiropractic",
-              "label": "Chiropractic Care",
-              "enabled": true,
-              "children": []
-            },
-            {
               "id": "srv-shockwave-therapy",
               "href": "/services/shockwave-therapy",
               "label": "Shockwave Therapy",
@@ -719,13 +682,6 @@
               "id": "srv-knee-bracing",
               "href": "/services/knee-bracing",
               "label": "Knee Bracing",
-              "enabled": true,
-              "children": []
-            },
-            {
-              "id": "srv-pelvic-health",
-              "href": "/services/pelvic-health",
-              "label": "Pelvic Health",
               "enabled": true,
               "children": []
             }

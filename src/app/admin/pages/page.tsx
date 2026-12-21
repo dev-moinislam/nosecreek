@@ -51,7 +51,7 @@ const NEIGHBORHOOD_PRESETS = [
     title: "Physiotherapy in Thorncliffe Calgary | Nose Creek Physiotherapy",
     subtitle: "Personalized, Compassionate Physical Rehabilitation Just Minutes From Thorncliffe",
     badge: "Thorncliffe & North Calgary Physiotherapy",
-    description: "<p>If you live or work in <strong>Thorncliffe, Calgary</strong> and are suffering from back pain, neck stiffness, sports injuries, or joint discomfort, <strong>Nose Creek Physiotherapy</strong> is your trusted neighborhood rehabilitation clinic.</p><p>Located just moments away at Beddington Towne Centre, our team of licensed physical therapists, chiropractors, and massage therapists provide one-on-one, hands-on treatment designed to resolve the root cause of your pain—not just mask the symptoms.</p>",
+    description: "<p>If you live or work in <strong>Thorncliffe, Calgary</strong> and are suffering from back pain, neck stiffness, sports injuries, or joint discomfort, <strong>Nose Creek Physiotherapy</strong> is your trusted neighborhood rehabilitation clinic.</p><p>Located just moments away at Beddington Towne Centre, our team of licensed physical therapists and massage therapists provide one-on-one, hands-on treatment designed to resolve the root cause of your pain—not just mask the symptoms.</p>",
     descriptionCol2: "<h3>Why Thorncliffe Residents Choose Nose Creek Physio</h3><ul><li><strong>Fast, Convenient Access:</strong> Only a 4-minute drive from Thorncliffe with abundant free plaza parking.</li><li><strong>Direct Insurance Billing:</strong> We bill directly to over 25 major health insurance providers (Blue Cross, Sun Life, Manulife, Canada Life, and more).</li><li><strong>Experienced Clinicians:</strong> Over 23 years of clinical excellence with FCAMPT advanced manual therapy credentials.</li><li><strong>Evening & Saturday Appointments:</strong> Flexible scheduling before or after your workday.</li></ul>",
     benefits: [
       "Direct Billing to 25+ Major Insurers",
@@ -94,7 +94,7 @@ const NEIGHBORHOOD_PRESETS = [
     name: "Huntington Hills",
     slug: "huntington-hills-physiotherapy",
     title: "Physiotherapy in Huntington Hills Calgary | Nose Creek Physiotherapy",
-    subtitle: "Evidence-Based Physiotherapy & Chiropractic Care Serving Huntington Hills Residents",
+    subtitle: "Evidence-Based Physiotherapy & Massage Therapy Serving Huntington Hills Residents",
     badge: "Huntington Hills & North Calgary Care",
     description: "<p>Residents of <strong>Huntington Hills</strong> seeking top-tier physiotherapy, sports injury rehabilitation, or chronic pain relief have relied on <strong>Nose Creek Physiotherapy</strong> since 2001.</p><p>Whether you're recovering from a workplace injury, preparing for surgery, dealing with sciatica, or looking to regain your mobility, our multidisciplinary team provides personalized care tailored to your unique goals.</p>",
     descriptionCol2: "<h3>Comprehensive Care for Huntington Hills Patients</h3><ul><li><strong>Spinal & Joint Care:</strong> Targeted relief for lower back pain, sciatica, neck stiffness, and whiplash.</li><li><strong>Sports Rehabilitation:</strong> Evidence-informed therapy for runners, hockey players, soccer athletes, and weekend warriors.</li><li><strong>No Waitlists:</strong> Same-week and next-day appointment availability so you can start recovering immediately.</li><li><strong>Direct Billing:</strong> Instant claims processing for minimal out-of-pocket hassle.</li></ul>",
@@ -127,7 +127,7 @@ const NEIGHBORHOOD_PRESETS = [
       },
       {
         question: "What therapies do you offer for Huntington Hills residents?",
-        answer: "Our services include manual therapy, therapeutic exercise prescription, intramuscular stimulation (IMS / dry needling), massage therapy, chiropractic adjustments, custom orthotics, and shockwave therapy."
+        answer: "Our services include manual therapy, therapeutic exercise prescription, intramuscular stimulation (IMS / dry needling), massage therapy, custom orthotics, and shockwave therapy."
       }
     ]
   },
@@ -138,7 +138,7 @@ const NEIGHBORHOOD_PRESETS = [
     subtitle: "Restore Mobility, Relieve Pain & Move Naturally Near MacEwan Glen",
     badge: "MacEwan & Calgary NW Community Care",
     description: "<p>Looking for a caring, results-driven physiotherapy clinic near <strong>MacEwan, Calgary</strong>? At <strong>Nose Creek Physiotherapy</strong>, our mission is to help you overcome acute injuries and chronic limitations so you can get back to doing what you love.</p><p>We take the time to listen, perform thorough biomechanical assessments, and create custom treatment roadmaps that empower lasting wellness.</p>",
-    descriptionCol2: "<h3>Clinic Advantages for MacEwan Families</h3><ul><li><strong>5 Minutes Away:</strong> Quick commute via Berkshire Blvd with stress-free free parking outside our clinic doors.</li><li><strong>Multidisciplinary Team:</strong> Access physiotherapists, massage therapists, and chiropractors under one supportive roof.</li><li><strong>Advanced Modalities:</strong> Equipped with Shockwave therapy, IMS dry needling, and gait analysis for custom orthotics.</li></ul>",
+    descriptionCol2: "<h3>Clinic Advantages for MacEwan Families</h3><ul><li><strong>5 Minutes Away:</strong> Quick commute via Berkshire Blvd with stress-free free parking outside our clinic doors.</li><li><strong>Multidisciplinary Team:</strong> Access physiotherapists, massage therapists, and acupuncturists under one supportive roof.</li><li><strong>Advanced Modalities:</strong> Equipped with Shockwave therapy, IMS dry needling, and gait analysis for custom orthotics.</li></ul>",
     benefits: [
       "Only 5 Minutes East via Berkshire Blvd",
       "Direct Extended Health Billing Available",
@@ -183,7 +183,7 @@ const NEIGHBORHOOD_PRESETS = [
     benefits: [
       "Located In The Centre of Beddington",
       "Direct Billing to 25+ Health Insurers",
-      "Open Early at 6:45 AM & Open Saturdays",
+      "Open Early at 7:00 AM & Open Saturdays",
       "540+ Five-Star Patient Reviews",
       "Full Gym & Private Treatment Rooms",
       "Free Plaza Parking Outside"
@@ -209,7 +209,7 @@ const NEIGHBORHOOD_PRESETS = [
       },
       {
         question: "What are your clinic hours?",
-        answer: "We are open Monday through Thursday 6:45am–7:15pm, Friday 6:45am–6:00pm, and Saturdays 8:00am–1:00pm."
+        answer: "We are open Monday through Friday 7:00am–8:00pm and Saturdays 8:00am–2:00pm."
       }
     ]
   }
@@ -262,7 +262,7 @@ const SECTION_DEFINITIONS: Record<string, { label: string; icon: string; default
     label: "Practitioners & Team Carousel",
     icon: "👥",
     defaultTitle: "Meet Your Dedicated Clinical Team",
-    description: "Scrollable team showcase displaying licensed physiotherapists and chiropractors."
+    description: "Scrollable team showcase displaying licensed physiotherapists and massage therapists."
   },
   faqs: {
     label: "Frequently Asked Questions",
@@ -341,7 +341,7 @@ const PAGE_SECTION_TEMPLATES = [
             "Direct Billing to 25+ Extended Health Insurers",
             "FCAMPT Certified Manual Therapy Clinicians",
             "Free Dedicated Parking Directly Outside Clinic Doors",
-            "Early Morning at 6:45 AM & Saturday Appointments",
+            "Early Morning at 7:00 AM & Saturday Appointments",
             "No Doctor Referral Required to Start Treatment"
           ]
         }

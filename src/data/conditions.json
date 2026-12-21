@@ -593,7 +593,6 @@
     "relatedServices": [
       "physiotherapy",
       "massage-therapy",
-      "chiropractic-care",
       "acupuncture",
       "shockwave-therapy"
     ],
@@ -704,7 +703,6 @@
       "physiotherapy",
       "massage-therapy",
       "acupuncture",
-      "chiropractic-care",
       "shockwave-therapy"
     ],
     "sort_order": 2,
@@ -808,7 +806,6 @@
     ],
     "relatedServices": [
       "physiotherapy",
-      "chiropractic-care",
       "massage-therapy",
       "shockwave-therapy",
       "acupuncture"
@@ -914,8 +911,7 @@
     "relatedServices": [
       "physiotherapy",
       "shockwave-therapy",
-      "massage-therapy",
-      "chiropractic-care"
+      "massage-therapy"
     ],
     "sort_order": 4,
     "is_published": true,
@@ -1021,7 +1017,6 @@
       "physiotherapy",
       "massage-therapy",
       "shockwave-therapy",
-      "chiropractic-care",
       "acupuncture"
     ],
     "sort_order": 5,
@@ -1125,7 +1120,6 @@
     ],
     "relatedServices": [
       "physiotherapy",
-      "chiropractic-care",
       "massage-therapy",
       "acupuncture"
     ],
@@ -1209,8 +1203,8 @@
         "answer": "Gentle, non-compressive movements are safe and essential for joint lubrication. We guide you through specific offloading angles that avoid painful bone spur impingement."
       },
       {
-        "question": "How Helpful Is Chiropractic Care For Overcoming Shoulder Stiffness?",
-        "answer": "Chiropractic adjustments to the cervical and upper thoracic spine restore thoracic extension and rib mobility, allowing the shoulder blade to glide freely and reducing compensatory shoulder strain."
+        "question": "How Helpful Is Spinal Mobilization For Overcoming Shoulder Stiffness?",
+        "answer": "Manual therapy mobilizations to the cervical and upper thoracic spine restore thoracic extension and rib mobility, allowing the shoulder blade to glide freely and reducing compensatory shoulder strain."
       },
       {
         "question": "What Is The Best Home Management Strategy For Morning Joint Stiffness?",
@@ -1221,7 +1215,6 @@
       "physiotherapy",
       "massage-therapy",
       "acupuncture",
-      "chiropractic-care",
       "shockwave-therapy"
     ],
     "sort_order": 10,
@@ -1305,7 +1298,6 @@
     "relatedServices": [
       "physiotherapy",
       "massage-therapy",
-      "chiropractic-care",
       "acupuncture"
     ],
     "sort_order": 11,
@@ -1382,15 +1374,14 @@
         "answer": "Avoid heavy overhead throwing, wide-grip behind-the-neck presses, and sudden heavy pulling until rotator cuff stability is rebuilt to protect the biceps anchor."
       },
       {
-        "question": "Can Chiropractic Care Help With My Labrum Tear Recovery?",
-        "answer": "Yes, gentle chiropractic adjustments to the thoracic spine and ribs improve overall upper body mechanics, reducing rotational stress on the shoulder joint."
+        "question": "Can Spinal Manual Therapy Help With My Labrum Tear Recovery?",
+        "answer": "Yes, gentle manual therapy mobilizations to the thoracic spine and ribs improve overall upper body mechanics, reducing rotational stress on the shoulder joint."
       }
     ],
     "relatedServices": [
       "physiotherapy",
       "massage-therapy",
       "acupuncture",
-      "chiropractic-care",
       "shockwave-therapy"
     ],
     "sort_order": 12,
@@ -1467,15 +1458,14 @@
         "answer": "A dislocation is a complete separation where the ball comes completely out of the socket and usually requires reduction. A subluxation is a partial slip where the bone slides out momentarily and pops back in."
       },
       {
-        "question": "Can Chiropractic Care Help With My Post-Dislocation Stiffness?",
-        "answer": "Yes, gentle chiropractic mobilizations to the thoracic spine and rib cage relieve compensatory stiffness without stressing the healing shoulder ligaments."
+        "question": "Can Spinal Manual Therapy Help With My Post-Dislocation Stiffness?",
+        "answer": "Yes, gentle manual therapy mobilizations to the thoracic spine and rib cage relieve compensatory stiffness without stressing the healing shoulder ligaments."
       }
     ],
     "relatedServices": [
       "physiotherapy",
       "massage-therapy",
       "acupuncture",
-      "chiropractic-care",
       "shockwave-therapy"
     ],
     "sort_order": 13,
@@ -1560,7 +1550,6 @@
       "physiotherapy",
       "massage-therapy",
       "acupuncture",
-      "chiropractic-care",
       "shockwave-therapy"
     ],
     "sort_order": 14,
@@ -1633,8 +1622,8 @@
         "answer": "During acute flare-ups, modifying overhead tasks is helpful. However, complete avoidance weakens muscles. We teach you modified movement angles (in the scapular plane) that keep the joint corridor open."
       },
       {
-        "question": "How Helpful Is Chiropractic Care For Shoulder Impingement?",
-        "answer": "Very helpful. Adjusting the upper thoracic spine and ribs restores extension, which is required for the shoulder blade to rotate upward properly during arm elevation."
+        "question": "How Helpful Is Spinal Mobilization For Shoulder Impingement?",
+        "answer": "Very helpful. Mobilizing the upper thoracic spine and ribs restores extension, which is required for the shoulder blade to rotate upward properly during arm elevation."
       },
       {
         "question": "Why Does Sitting At My Computer Desk Make My Impingement Worse?",
@@ -1644,7 +1633,6 @@
     "relatedServices": [
       "physiotherapy",
       "massage-therapy",
-      "chiropractic-care",
       "acupuncture",
       "shockwave-therapy"
     ],
@@ -1730,7 +1718,6 @@
       "physiotherapy",
       "acupuncture",
       "massage-therapy",
-      "chiropractic-care",
       "shockwave-therapy"
     ],
     "sort_order": 16,
@@ -1814,7 +1801,6 @@
     "relatedServices": [
       "physiotherapy",
       "massage-therapy",
-      "chiropractic-care",
       "acupuncture",
       "shockwave-therapy"
     ],
@@ -1900,7 +1886,6 @@
       "physiotherapy",
       "shockwave-therapy",
       "massage-therapy",
-      "chiropractic-care",
       "acupuncture"
     ],
     "sort_order": 18,

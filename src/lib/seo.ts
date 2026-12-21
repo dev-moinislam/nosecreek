@@ -63,7 +63,7 @@ export const CORE_PAGES: SiteRouteInfo[] = [
     name: "Our Practitioners & Team Directory",
     category: "Core Pages",
     defaultTitle: "Meet Our Team | Nose Creek Physiotherapy Calgary",
-    defaultDescription: "Get to know the highly qualified physiotherapists, chiropractors, and massage therapists at Nose Creek Physiotherapy in Calgary.",
+    defaultDescription: "Get to know the highly qualified physiotherapists, massage therapists, and acupuncturists at Nose Creek Physiotherapy in Calgary.",
     defaultOgImage: "/images/team/team-banner.jpg"
   },
   {

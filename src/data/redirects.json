@@ -40,6 +40,36 @@
       "notes": "Custom marketing campaign shortlink",
       "hitCount": 0,
       "createdAt": "2026-09-08T00:00:00.000Z"
+    },
+    {
+      "id": "rule-client-update-0",
+      "fromPath": "/services/chiropractic",
+      "toPath": "/services",
+      "statusCode": 301,
+      "enabled": true,
+      "notes": "Removed per client update Dec 2026",
+      "hitCount": 0,
+      "createdAt": "2026-12-21T05:40:00.000Z"
+    },
+    {
+      "id": "rule-client-update-1",
+      "fromPath": "/services/pelvic-health",
+      "toPath": "/services",
+      "statusCode": 301,
+      "enabled": true,
+      "notes": "Removed per client update Dec 2026",
+      "hitCount": 0,
+      "createdAt": "2026-12-21T05:40:00.000Z"
+    },
+    {
+      "id": "rule-client-update-2",
+      "fromPath": "/team/dr-alex-toutant",
+      "toPath": "/team",
+      "statusCode": 301,
+      "enabled": true,
+      "notes": "Removed per client update Dec 2026",
+      "hitCount": 0,
+      "createdAt": "2026-12-21T05:40:00.000Z"
     }
   ],
   "notFoundLogs": [

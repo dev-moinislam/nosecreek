@@ -19,7 +19,7 @@ const FALLBACK_LOCATION: any = {
     directionsUrl: "https://www.google.com/maps/dir//Nose+Creek+Physiotherapy",
     insuranceNote: "Insurance-covered physiotherapy · Extended-health direct billing available.",
     hoursList: [
-      { day: "Monday – Friday", hours: "6:45 AM – 7:15 PM" },
+      { day: "Monday – Friday", hours: "7:00 AM – 8:00 PM" },
       { day: "Saturday", hours: "8:00 AM – 2:00 PM" },
       { day: "Sunday", hours: "Closed" }
     ],
@@ -105,7 +105,7 @@ export default function VisitUsSection({ customEyebrow, customTitle }: VisitUsSe
               directionsUrl: d.seo?.directionsUrl || "https://www.google.com/maps/dir//Nose+Creek+Physiotherapy",
               insuranceNote: d.seo?.insuranceNote || "Insurance-covered physiotherapy · Extended-health direct billing available.",
               hoursList: d.seo?.hoursList || [
-                { day: "Monday – Friday", hours: "6:45 AM – 7:15 PM" },
+                { day: "Monday – Friday", hours: "7:00 AM – 8:00 PM" },
                 { day: "Saturday", hours: "8:00 AM – 2:00 PM" },
                 { day: "Sunday", hours: "Closed" }
               ],
@@ -150,7 +150,7 @@ export default function VisitUsSection({ customEyebrow, customTitle }: VisitUsSe
     loc?.directionsUrl || "https://www.google.com/maps/dir//Nose+Creek+Physiotherapy";
 
   const hours = loc?.hoursList || [
-    { day: "Monday – Friday", hours: "6:45 AM – 7:15 PM" },
+    { day: "Monday – Friday", hours: "7:00 AM – 8:00 PM" },
     { day: "Saturday", hours: "8:00 AM – 2:00 PM" },
     { day: "Sunday", hours: "Closed" }
   ];

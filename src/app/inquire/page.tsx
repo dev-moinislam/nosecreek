@@ -256,7 +256,7 @@ export default function InquirePage() {
                 Discipline / Service Needed:
               </label>
               <div style={{ display: "flex", flexWrap: "wrap", gap: 20 }}>
-                {["Physical Therapy", "Chiropractic", "Massage"].map((disc) => (
+                {["Physical Therapy", "Massage", "Acupuncture"].map((disc) => (
                   <label key={disc} style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 15, cursor: "pointer", fontWeight: 600, color: "#334155" }}>
                     <input
                       type="radio"

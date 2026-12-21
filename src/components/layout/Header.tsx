@@ -529,7 +529,7 @@ export default function Header({
               <span>Rated 4.9 / 5 from 545 Google reviews</span>
             </div>
             <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "10px 22px" }}>
-              <span>Direct billing available · {siteSettings.openingHours?.weekdays ? `Open ${siteSettings.openingHours.weekdays}` : "Open 6:45am–7:15pm"}</span>
+              <span>Direct billing available · {siteSettings.openingHours?.weekdays ? `Open ${siteSettings.openingHours.weekdays}` : "Open 7am–8pm"}</span>
               <a href={`tel:${topBarPhone.replace(/[^0-9+]/g, "")}`} style={{ color: "#8cc63f", fontWeight: 700, textDecoration: "none" }}>
                 {topBarPhone}
               </a>
