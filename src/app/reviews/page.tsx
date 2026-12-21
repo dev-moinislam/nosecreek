@@ -9,7 +9,7 @@ export async function generateMetadata() {
   return resolvePageMetadata("/reviews", {
     title: "Patient Reviews & Testimonials | Nose Creek Physiotherapy Calgary",
     description:
-      "Read real 5-star reviews from over 545 Calgary patients. See how our physiotherapists and chiropractors helped them overcome chronic back, neck, and joint pain."
+      "Read real 5-star reviews from over 545 Calgary patients. See how our physiotherapists and massage therapists helped them overcome chronic back, neck, and joint pain."
   });
 }
 
@@ -310,7 +310,7 @@ export default async function ReviewsPage() {
                 { title: "Knee Pain & Arthritis", href: "/conditions/knee-pain" },
                 { title: "Shoulder Pain & Rotator Cuff", href: "/conditions/shoulder-pain" },
                 { title: "Physiotherapy Services", href: "/services/physiotherapy" },
-                { title: "Chiropractic Care", href: "/services/chiropractic" },
+                { title: "Massage Therapy", href: "/services/massage-therapy" },
                 { title: "IMS Dry Needling", href: "/services/dry-needling" },
                 { title: "Meet The Clinical Team", href: "/team" }
               ].map((item) => (

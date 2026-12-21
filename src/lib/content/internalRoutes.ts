@@ -44,7 +44,7 @@ export const CORE_PAGES: InternalRouteItem[] = [
     url: "/team",
     category: "page",
     badge: "Core Page",
-    description: "Registered physiotherapists, chiropractors, and massage therapists."
+    description: "Registered physiotherapists, massage therapists, and acupuncturists."
   },
   {
     id: "page-locations",
@@ -168,8 +168,6 @@ export const DEFAULT_SERVICE_ROUTES: InternalRouteItem[] = [
   { id: "srv-shockwave-therapy", title: "Shockwave Therapy", url: "/services/shockwave-therapy", category: "service", badge: "Service", description: "Acoustic wave therapy accelerating tissue regeneration." },
   { id: "srv-acupuncture", title: "Acupuncture & Dry Needling", url: "/services/acupuncture", category: "service", badge: "Service", description: "Trigger point dry needling and evidence-based acupuncture." },
   { id: "srv-knee-bracing", title: "Custom Knee Bracing", url: "/services/custom-knee-bracing", category: "service", badge: "Service", description: "Custom knee braces for ligament instability and osteoarthritis." },
-  { id: "srv-chiropractic", title: "Chiropractic Care", url: "/services/chiropractic", category: "service", badge: "Service", description: "Spinal alignment and musculoskeletal joint adjustments." },
-  { id: "srv-pelvic-health", title: "Pelvic Health Physiotherapy", url: "/services/pelvic-health-physiotherapy", category: "service", badge: "Service", description: "Specialized pelvic floor rehabilitation." },
   { id: "srv-vestibular", title: "Vestibular Rehabilitation", url: "/services/vestibular-rehabilitation", category: "service", badge: "Service", description: "Targeted balance and dizziness therapy." }
 ];
 

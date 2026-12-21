@@ -3,7 +3,6 @@ import React, { useState } from "react";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import WorkshopRegistrationForm from "@/components/forms/WorkshopRegistrationForm";
 import WorkshopReplayModal from "@/components/forms/WorkshopReplayModal";
-import OptimizedImage from "@/components/ui/OptimizedImage";
 
 const benefitsList = [
   "All those painkillers and anti-inflammatories just don't seem to help anymore",
@@ -30,7 +29,7 @@ const expectationsList = [
   },
   {
     title: "Learn How to Make the Best Treatment Decision",
-    desc: "Understand the differences between manual therapy, chiropractic, IMS needling, and exercise rehab so you choose what fits you best."
+    desc: "Understand the differences between manual therapy, IMS needling, acupuncture, and exercise rehab so you choose what fits you best."
   },
   {
     title: "Uncover Common Mistakes That Worsen Pain",
@@ -203,96 +202,6 @@ export default function WorkshopsPage() {
                 ))}
               </tbody>
             </table>
-          </div>
-
-        </div>
-      </section>
-
-      {/* ── 3. FEATURED WEBINAR: ORTHOTICS WEBINAR ── */}
-      <section id="webinars" style={{ padding: "clamp(48px, 6vw, 80px) 0", background: "#f8fafc", borderTop: "1px solid #e7edf1", borderBottom: "1px solid #e7edf1" }}>
-        <div style={{ maxWidth: 1050, margin: "0 auto", padding: "0 24px" }}>
-          
-          <div style={{ textAlign: "center", marginBottom: 36 }}>
-            <div style={{ fontFamily: "'Poppins',sans-serif", fontWeight: 700, color: "#1c9fd8", letterSpacing: "1.5px", fontSize: 13, textTransform: "uppercase", marginBottom: 8 }}>
-              Upcoming Health Education Class
-            </div>
-            <h2 style={{ fontSize: "clamp(26px, 3.6vw, 38px)", fontWeight: 800, color: "#1d2b34", letterSpacing: "-0.5px" }}>
-              Orthotics <span style={{ color: "#1c9fd8" }}>Webinar</span>
-            </h2>
-          </div>
-
-          <div
-            style={{
-              background: "#fff",
-              borderRadius: 20,
-              border: "1px solid #e7edf1",
-              boxShadow: "0 12px 36px rgba(18,60,80,0.08)",
-              overflow: "hidden",
-              display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
-              gap: 0,
-              alignItems: "center"
-            }}
-          >
-            {/* Webinar Poster Image */}
-            <div style={{ padding: "clamp(24px, 4vw, 36px)", background: "linear-gradient(135deg, #f0f7fa 0%, #e2f0f7 100%)", display: "flex", justifyContent: "center", alignItems: "center" }}>
-              <OptimizedImage
-                src="/images/workshops/orthotics-webinar.jpg"
-                alt="Orthotics Webinar with Dr. Alex Toutant"
-                width={280}
-                height={280}
-                fallbackSrc="/images/clinic/reception-desktop.jpg"
-                style={{
-                  maxWidth: "280px",
-                  width: "100%",
-                  height: "auto",
-                  borderRadius: 14,
-                  boxShadow: "0 10px 30px rgba(18,60,80,0.16)",
-                  display: "block"
-                }}
-              />
-            </div>
-
-            {/* Webinar Details & Registration */}
-            <div style={{ padding: "clamp(28px, 4vw, 44px)" }}>
-              <div style={{ display: "inline-block", background: "#eef6e4", color: "#486e24", fontWeight: 700, fontSize: 13, padding: "6px 14px", borderRadius: 999, marginBottom: 14, fontFamily: "'Poppins',sans-serif" }}>
-                Bonus: Attend &amp; Win a FREE 60-Minute Massage!
-              </div>
-
-              <h3 style={{ fontSize: "clamp(22px, 2.8vw, 28px)", fontWeight: 800, color: "#1d2b34", letterSpacing: "-0.4px", lineHeight: 1.25, marginBottom: 14 }}>
-                Manage Foot Pain &amp; Discover If Custom Orthotics Are Right For You
-              </h3>
-
-              <p style={{ fontSize: 15.5, color: "#48535c", lineHeight: 1.65, marginBottom: 20 }}>
-                Join our <strong>Orthotics Webinar</strong> on <strong>Wednesday, April 16th at 7:00 PM</strong> hosted by <strong>Dr. Alex Toutant</strong> live over Zoom. We will provide actionable guidance to help you manage foot pain, improve biomechanics, and find out if custom orthotics can restore your pain-free mobility.
-              </p>
-
-              <div style={{ background: "#f8fafc", border: "1px solid #e7edf1", borderRadius: 12, padding: "16px 20px", marginBottom: 24, fontSize: 14.5, color: "#1d2b34", lineHeight: 1.7 }}>
-                <div><strong>Date &amp; Time:</strong> Wednesday, April 16th at 7:00 PM</div>
-                <div><strong>Host:</strong> Dr. Alex Toutant, DC</div>
-                <div><strong>Location:</strong> Interactive Live Zoom Webinar</div>
-                <div><strong>Cost:</strong> 100% Free (Registration Required)</div>
-              </div>
-
-              <a
-                href="#register"
-                style={{
-                  display: "inline-block",
-                  background: "#1c9fd8",
-                  color: "#fff",
-                  fontFamily: "'Poppins',sans-serif",
-                  fontWeight: 700,
-                  fontSize: 15.5,
-                  padding: "13px 28px",
-                  borderRadius: 9,
-                  textDecoration: "none",
-                  boxShadow: "0 6px 16px rgba(28,159,216,0.32)",
-                  transition: "background 0.2s ease"
-                }}
-              >
-                Click Here to Register &raquo;
-              </a>
-            </div>
           </div>
 
         </div>

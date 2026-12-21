@@ -72,7 +72,7 @@
     "role": "Physiotherapist",
     "title": "BScPT, Registered Physiotherapist",
     "shortBio": "Rizelle is a dedicated physiotherapist passionate about helping patients restore movement and reduce pain through evidence-based treatments.",
-    "fullBio": "Rizelle Manzano is a registered physiotherapist with a strong foundation in orthopaedic and musculoskeletal rehabilitation. She combines gentle joint mobilization, soft tissue release, pelvic floor health, and therapeutic exercise prescription to empower patients to achieve lasting, pain-free mobility.",
+    "fullBio": "Rizelle Manzano is a registered physiotherapist with a strong foundation in orthopaedic and musculoskeletal rehabilitation. She combines gentle joint mobilization, soft tissue release, and therapeutic exercise prescription to empower patients to achieve lasting, pain-free mobility.",
     "profileImage": "/images/team/rizelle-manzano.webp",
     "specialties": [
       "Orthopaedic Rehabilitation",
@@ -98,8 +98,7 @@
       "nose-creek-clinic"
     ],
     "services": [
-      "physiotherapy",
-      "pelvic-health"
+      "physiotherapy"
     ],
     "languages": [
       "English",
@@ -113,7 +112,7 @@
     "order": 2,
     "seo": {
       "title": "Rizelle Manzano | Physiotherapist | Nose Creek Physiotherapy",
-      "description": "Meet Rizelle Manzano, registered physiotherapist specializing in orthopaedic and pelvic health physiotherapy at Nose Creek.",
+      "description": "Meet Rizelle Manzano, registered physiotherapist specializing in orthopaedic physiotherapy at Nose Creek.",
       "ogTitle": "Rizelle Manzano, Physiotherapist | Nose Creek Physiotherapy",
       "ogDescription": "Evidence-based orthopaedic physical therapy with Rizelle Manzano in Calgary."
     }
@@ -292,8 +291,7 @@
       "nose-creek-clinic"
     ],
     "services": [
-      "physiotherapy",
-      "pelvic-health"
+      "physiotherapy"
     ],
     "languages": [
       "English"
@@ -309,58 +307,6 @@
       "description": "Meet Madelyne Agius, registered physiotherapist specializing in musculoskeletal recovery in Calgary North.",
       "ogTitle": "Madelyne Agius, Physiotherapist | Nose Creek Physiotherapy",
       "ogDescription": "Personalized manual therapy and physical rehabilitation with Madelyne Agius."
-    }
-  },
-  {
-    "id": "dr-alex-toutant",
-    "slug": "dr-alex-toutant",
-    "name": "Dr. Alex Toutant",
-    "role": "Chiropractor",
-    "title": "DC, Doctor of Chiropractic",
-    "shortBio": "Dr. Toutant provides comprehensive chiropractic care focused on spinal health, posture, and athletic performance.",
-    "fullBio": "Dr. Alex Toutant is a Doctor of Chiropractic dedicated to diagnosing and resolving biomechanical restrictions in the spine and extremities. Through gentle chiropractic adjustments, soft tissue release, and functional movement screens, Dr. Toutant helps patients overcome back pain, neck stiffness, and headaches.",
-    "profileImage": "/images/team/alex-toutant.jpg",
-    "specialties": [
-      "Spinal Adjustments",
-      "Postural Correction",
-      "Athletic Rehabilitation",
-      "Extremity Adjustments",
-      "Sciatica Relief"
-    ],
-    "credentials": [
-      "Doctor of Chiropractic (DC)",
-      "Canadian Chiropractic Association Member"
-    ],
-    "education": [
-      "Doctor of Chiropractic - Canadian Memorial Chiropractic College",
-      "Bachelor of Science in Kinesiology"
-    ],
-    "certifications": [
-      "Licensed Doctor of Chiropractic",
-      "Myofascial Release Certified"
-    ],
-    "experience": "5+ Years Experience",
-    "locations": [
-      "nose-creek-clinic"
-    ],
-    "services": [
-      "physiotherapy"
-    ],
-    "languages": [
-      "English",
-      "French"
-    ],
-    "email": "info@nosecreekphysiotherapy.com",
-    "phone": "403-295-8590",
-    "bookingUrl": "https://app.practiceperfectemr.com/onlinebooking/657/#/landing/nosecreekbeddington",
-    "featured": true,
-    "isDirector": false,
-    "order": 7,
-    "seo": {
-      "title": "Dr. Alex Toutant | Chiropractor | Nose Creek Physiotherapy",
-      "description": "Meet Dr. Alex Toutant, Doctor of Chiropractic offering spinal care and athletic performance care in Calgary.",
-      "ogTitle": "Dr. Alex Toutant, Chiropractor | Nose Creek Physiotherapy",
-      "ogDescription": "Chiropractic spinal adjustments and posture rehabilitation with Dr. Alex Toutant."
     }
   },
   {

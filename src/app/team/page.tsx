@@ -9,7 +9,7 @@ import { resolvePageMetadata } from "@/lib/seo";
 export async function generateMetadata() {
   return resolvePageMetadata("/team", {
     title: "Meet Our Team | Nose Creek Physiotherapy Calgary",
-    description: "Get to know the highly qualified physiotherapists, chiropractors, and massage therapists at Nose Creek Physiotherapy in Calgary."
+    description: "Get to know the highly qualified physiotherapists, massage therapists, and acupuncturists at Nose Creek Physiotherapy in Calgary."
   });
 }
 
@@ -30,7 +30,7 @@ export default async function TeamPage() {
           </div>
           <h1 style={{ fontSize: "clamp(28px, 4vw, 42px)", fontWeight: 800 }}>Meet Our Team</h1>
           <p style={{ color: "#5a6570", maxWidth: "600px", margin: "12px auto 0", fontSize: 16 }}>
-            Our multidisciplinary team of licensed physiotherapists, chiropractors, and massage therapists work together to provide complete recovery solutions.
+            Our multidisciplinary team of licensed physiotherapists, massage therapists, and acupuncturists work together to provide complete recovery solutions.
           </p>
         </div>
 

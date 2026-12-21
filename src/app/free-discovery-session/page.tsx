@@ -109,7 +109,7 @@ export default function FreeDiscoverySessionPage() {
               textTransform: "none"
             }}
           >
-            Apply for a Free 15 Min Chiropractic <strong style={{ color: "#3db4e5" }}>&ldquo;Discovery Session&rdquo;</strong> (to See if You Like it)
+            Apply for a Free 15 Min Physiotherapy <strong style={{ color: "#3db4e5" }}>&ldquo;Discovery Session&rdquo;</strong> (to See if You Like it)
           </h1>
 
           {/* Embedded YouTube Video */}
