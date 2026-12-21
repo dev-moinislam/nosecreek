@@ -70,6 +70,26 @@
       "notes": "Removed per client update Dec 2026",
       "hitCount": 0,
       "createdAt": "2026-12-21T05:40:00.000Z"
+    },
+    {
+      "id": "rule-client-update-team-0",
+      "fromPath": "/team/rizelle-manzano",
+      "toPath": "/team",
+      "statusCode": 301,
+      "enabled": true,
+      "notes": "Removed per client update Dec 2026",
+      "hitCount": 0,
+      "createdAt": "2026-12-21T15:30:00.000Z"
+    },
+    {
+      "id": "rule-client-update-team-1",
+      "fromPath": "/team/samuel-adelugba",
+      "toPath": "/team",
+      "statusCode": 301,
+      "enabled": true,
+      "notes": "Removed per client update Dec 2026",
+      "hitCount": 0,
+      "createdAt": "2026-12-21T15:30:00.000Z"
     }
   ],
   "notFoundLogs": [
